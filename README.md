@@ -5,6 +5,7 @@ I'm a second-year Data Science and Artificial Intelligence student at Nanyang Te
 ## Project
 
 **[Turn-based combat game](https://github.com/ethankok/SC2002-Project)** · Java
+
 A command-line game built around object-oriented design. In our team I wrote the first version of the battle engine, the level and enemy waves, the speed-based turn order, and three of the items.
 
 ## Tools
