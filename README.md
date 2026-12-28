@@ -12,6 +12,10 @@ A command-line game built around object-oriented design. In our team I wrote the
 
 Hybrid sort, Dijkstra and knapsack, built and measured in a team of three. The hybrid sort was about 17% faster than merge sort on 10 million numbers.
 
+**[PCOS screening prototype](https://github.com/beldenlew/ovacare-pcos-screening)** · Python, JavaScript
+
+A chatbot and symptom score that help GPs decide who to test for polycystic ovary syndrome. Built with my team hall8bros for BioHackathon 2026.
+
 ## Tools
 
 Python, Java, Jupyter, Matplotlib
